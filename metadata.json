@@ -1,0 +1,8 @@
+{
+  "name": "Remix PUNDIT",
+  "description": "Where Football Data Meets Intelligent Predictions. AI-powered football prediction, accumulator builder, fixture analyser, weekly pools, and sports intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1.0",
+  "lastReviewed": "2026-12-29",
+  "transparencyNote": "This version-controlled ledger stores only verified, pre-match published PUNDIT prediction records. No historical win rates or fabricated results are seeded before live tracking begins. Predictions remain immutable once recorded.",
+  "coverageStatus": "Initialised — live verified record tracking begins as predictions are published and settled against official full-time scores.",
+  "records": []
+}
